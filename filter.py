@@ -67,7 +67,33 @@ try:
             excluded += 1
             continue
 
-        kept.append(block.strip())
+                # Tukar group-title dan group-logo
+        for i, line in enumerate(lines):
+            if line.startswith("#EXTINF:"):
+
+                line = re.sub(
+                    r'\s+group-title="[^"]*"',
+                    "",
+                    line
+                )
+
+                line = re.sub(
+                    r'\s+group-logo="[^"]*"',
+                    "",
+                    line
+                )
+
+                line = line.replace(
+                    "#EXTINF:-1",
+                    '#EXTINF:-1 group-title="Sports Live Event" '
+                    'group-logo="https://i.ibb.co/v4FN00JH/images-modified-1.png"',
+                    1
+                )
+
+                lines[i] = line
+                break
+
+        kept.append("\n".join(lines))
 
     status["excludedChannels"] = excluded
     status["totalOutputChannels"] = len(kept)

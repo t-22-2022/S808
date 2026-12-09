@@ -2,7 +2,7 @@ name: S808 Playlist Auto Update
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "2-57/5 * * * *"
   workflow_dispatch:
 
 permissions:

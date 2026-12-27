@@ -1,10 +1,11 @@
 {
-  "status": "OK",
-  "sourceOK": true,
-  "totalSourceChannels": 7,
-  "excludedChannels": 1,
-  "totalOutputChannels": 6,
+  "status": "BACKUP",
+  "sourceOK": false,
+  "totalSourceChannels": 0,
+  "excludedChannels": 0,
+  "totalOutputChannels": 0,
   "excludedPrefix": "https://bhns.bhns",
-  "lastUpdate": "2026-12-27T14:51:55.997413+00:00",
-  "error": null
+  "lastUpdate": "2026-12-27T19:14:41.671881+00:00",
+  "error": "HTTP Error 503: Backend.max_conn reached",
+  "backupAvailable": true
 }

@@ -1,10 +1,10 @@
 {
   "status": "OK",
   "sourceOK": true,
-  "totalSourceChannels": 27,
+  "totalSourceChannels": 2,
   "excludedChannels": 1,
-  "totalOutputChannels": 26,
+  "totalOutputChannels": 1,
   "excludedPrefix": "https://bhns.bhns",
-  "lastUpdate": "2026-12-30T20:59:29.204329+00:00",
+  "lastUpdate": "2026-12-31T01:35:47.020479+00:00",
   "error": null
 }
